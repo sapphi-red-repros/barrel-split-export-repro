@@ -1,0 +1,1 @@
+(()=>{"use strict";var r={},o={};function t(e){var s=o[e];if(void 0!==s)return s.exports;var l=o[e]={exports:{}};return r[e](l,l.exports,t),l.exports}t.rv=()=>"1.7.10",t.ruid="bundler=rspack@1.7.10",global.foo||=Symbol("foo"),console.log("light")})();

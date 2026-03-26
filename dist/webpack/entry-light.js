@@ -1,0 +1,1 @@
+(()=>{"use strict";var o={};o.g=function(){if("object"==typeof globalThis)return globalThis;try{return this||new Function("return this")()}catch(o){if("object"==typeof window)return window}}(),o.g.foo||=Symbol("foo"),console.log("light")})();

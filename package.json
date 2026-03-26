@@ -1,0 +1,19 @@
+{
+  "name": "barrel-treeshake-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:rolldown": "rolldown -c rolldown.config.mjs",
+    "build:rollup": "rollup -c rollup.config.mjs",
+    "build:webpack": "webpack -c webpack.config.cjs",
+    "build:rspack": "rspack build -c rspack.config.cjs"
+  },
+  "devDependencies": {
+    "@rspack/cli": "^1.7.10",
+    "@rspack/core": "^1.7.10",
+    "rolldown": "^1.0.0-rc.12",
+    "rollup": "^4.60.0",
+    "webpack": "^5.105.4",
+    "webpack-cli": "^7.0.2"
+  }
+}
